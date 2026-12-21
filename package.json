@@ -3,13 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node init && next dev",
-    "build": "node init && next build",
-    "start": "node init && next start",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
     "lint": "next lint",
     "prettier:write": "prettier --write \"./src/**/*.{ts,tsx}\"",
     "prettier:check": "prettier --check \"./src/**/*.{ts,tsx}\"",
-    "build:check": "node init && npm run prettier:check && npm run lint"
+    "build:check": "npm run prettier:check && npm run lint"
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.6",
